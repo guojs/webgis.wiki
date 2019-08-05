@@ -14,4 +14,20 @@
 *                       https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_week.csv
 *  GeoJSONLayer         https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_month.geojson
 *  GeoRSSLayer
-*  GraphicsLayer       客户端图层      
+*  GraphicsLayer       客户端图层 （点、线、面）
+*  GroupLayer
+   ImageryLayer
+
+
+
+
+
+
+
+
+
+
+
+
+
+     
