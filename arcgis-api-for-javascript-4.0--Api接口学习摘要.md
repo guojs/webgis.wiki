@@ -5,3 +5,13 @@
 * geometryEngineAsync： 客户端空间分析异步引擎
 * geodesicUtils:        大地测量、地理计算相关的，面积、距离、长度等。
 * GeographicTransformation:  坐标转换
+
+************************Layers***********************************
+ BaseDynamicLayer     服务端动态渲染的图层，每一次请求服务端重新生成图片
+ BaseElevationLayer   高层图层
+ BuildingSceneLayer   显示建筑物及其内部细节信息，通常展示BIM模型
+ CSVLayer             点数据图层（.csv or .txt）文件  经度（x），纬度(Y) 
+                      https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_week.csv
+ GeoJSONLayer         https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_month.geojson
+ GeoRSSLayer
+ GraphicsLayer       客户端图层      
